@@ -33,8 +33,8 @@ params=prepare_params(params);
 
 %% ================= RUN OPTIONS =================
 run_grid_benchmark  = false;   % benchmark multiple grids: full vs matrix-free
-matrix_free         = false;   % matrix-free calculation for current grid
-full_matrix_only    = true;    % full-matrix calculation only for current grid
+matrix_free         = true;   % matrix-free calculation for current grid
+full_matrix_only    = false;    % full-matrix calculation only for current grid
 compare_full_matrix = false;   % compare full vs matrix-free for current grid
 
 benchmark_Nx_list = [36 60];
